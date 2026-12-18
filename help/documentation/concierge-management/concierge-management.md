@@ -5,9 +5,9 @@ toc: true
 product_v2:
   - id: b6ee73fe-bdc6-47d9-99a2-80194514dd40
     internal-label: Brand Concierge
-source-git-commit: 91cbec8d6f4e4800e3bdc8c8f60bfe9ed168a963
+source-git-commit: 79bc10f81631c3a1bc6a99f5c0aa63b4aade8e5e
 workflow-type: tm+mt
-source-wordcount: '1702'
+source-wordcount: '1955'
 ht-degree: 1%
 ---
 
@@ -42,7 +42,7 @@ La création d’un service de conciergerie à partir d’une seule URL de site 
 
 1. Attendez que le système applique la configuration de base. Le système crée également un style visuel par défaut à l’aide de couleurs et de polices tirées du site web et active des compétences et des intégrations de base, telles qu’une compétence générale de questions-réponses liée au contenu du site web.
 
-1. Testez le concierge dans l’aperçu. Les vues bureau et mobile sont disponibles. Sélectionnez **Nouveau** pour redémarrer une conversation de test.
+1. Testez le concierge dans l’aperçu. Les vues bureau et mobile sont disponibles. Select **Nouveau** pour redémarrer une conversation de test.
 
 >[!IMPORTANT]
 >
@@ -62,14 +62,14 @@ Les éléments suivants sont configurés automatiquement lorsque vous créez un 
 
 Le compositeur, l’interface utilisée pour créer et configurer un concierge, utilise deux concepts associés :
 
-- **Intégration :** connexion à une source de données, telle qu’un contenu de site web ou un catalogue de produits en ligne. Une intégration récupère des informations, mais ne prend pas de décisions par elle-même.
+- **Intégration :** connexion à une source de données, telle qu’un contenu de site web ou un catalogue de produits en direct. Une intégration récupère des informations, mais ne prend pas de décisions par elle-même.
 - **Compétence :** comportement qui détermine ce que fait le concierge, le moment où il le fait et les intégrations qu’il peut utiliser.
 
 Une intégration peut proposer plusieurs compétences, tandis qu’une compétence peut utiliser plusieurs intégrations. Par exemple, une seule connexion au catalogue de produits peut prendre en charge plusieurs cas d’utilisation liés à un produit sans être reconstruite pour chaque compétence.
 
 ## Configuration des intégrations
 
-Sélectionnez **Parcourir les intégrations** pour afficher le catalogue d’intégration disponible.
+Select **Parcourez les intégrations** pour afficher le catalogue d’intégration disponible.
 
 | Intégration | Rôle | Remarques |
 |---|---|---|
@@ -77,8 +77,8 @@ Sélectionnez **Parcourir les intégrations** pour afficher le catalogue d’int
 | Recherche optimisée par l&#39;IA de contenu | Recherche du contenu AEM Sites | Pertinent pour les clients d’AEM Sites as a Cloud Service |
 | Liaison d&#39;entité | Résout les produits ou les mentions de marque dans le message d’un visiteur sur des entités de catalogue spécifiques | Prise en charge de l’intégration, généralement utilisée avec une intégration de recherche plutôt que seule |
 | COMMERCE MCP | Se connecte à un catalogue Adobe Commerce actif pour rechercher des produits, obtenir des détails sur les produits et des comparaisons | Non activé par défaut ; nécessite des codes ou des clés de l’équipe commerciale ou informatique |
-| Réservation de réunion | Permet aux visiteurs de réserver une réunion avec un représentant commercial | Nécessite une configuration avec le calendrier d&#39;un commercial. Voir [Chat en direct et réservation de réunions](../sales-handoff/overview.md). |
-| Conversation en direct | Connecte les visiteurs à un représentant commercial en direct | Nécessite une configuration avec la disponibilité d&#39;un représentant commercial. Voir [Chat en direct et réservation de réunions](../sales-handoff/overview.md). |
+| Réservation de réunion | Permet aux visiteurs de réserver une réunion avec un représentant commercial | Nécessite une configuration avec le calendrier d&#39;un commercial. Voir [Réservation de réunion et de conversation en direct](../sales-handoff/overview.md). |
+| Conversation en direct | Connecte les visiteurs à un représentant commercial en direct | Nécessite une configuration avec la disponibilité d&#39;un représentant commercial. Voir [Réservation de réunion et de conversation en direct](../sales-handoff/overview.md). |
 
 ### Activer et configurer une intégration
 
@@ -99,7 +99,7 @@ Vous pouvez ajouter plusieurs instances d’une même intégration, telles que d
 
 ## Configurer les compétences
 
-Les compétences déterminent ce qu&#39;un concierge peut faire pour les visiteurs. Sélectionnez **Parcourir les compétences** pour afficher le catalogue de compétences disponible.
+Les compétences déterminent ce qu&#39;un concierge peut faire pour les visiteurs. Select **Parcourez les compétences** pour afficher le catalogue de compétences disponible.
 
 | Compétence | Rôle | Intégration ou configuration requise |
 |---|---|---|
@@ -113,13 +113,13 @@ Les compétences déterminent ce qu&#39;un concierge peut faire pour les visiteu
 
 1. Ouvrez la mosaïque Compétence et sélectionnez **Modifier**.
 
-1. Définissez le nom, la description et les intentions de la compétence. Les intentions sont les phrases ou les sujets qui doivent déclencher la compétence, tels que `pricing` ou `compare products`. Vous pouvez ajouter plusieurs modes.
+1. Définissez le nom, la description et les intentions de la compétence. Les intentions sont les expressions ou les sujets qui doivent déclencher la compétence, par exemple `pricing` ou `compare products`. Vous pouvez ajouter plusieurs modes.
 
 1. Si la compétence nécessite une intégration, joignez l’intégration requise. Par exemple, une compétence en commerce nécessite Commerce MCP. Vous pouvez également sélectionner **Utiliser recommandé** pour permettre au compositeur de sélectionner automatiquement une intégration appropriée.
 
 1. Passez en revue et modifiez les instructions de début de la compétence selon les besoins.
 
-1. Sélectionnez **Enregistrer** et testez la modification dans l’aperçu dynamique.
+1. Select **Enregistrez** et testez la modification dans l’aperçu en direct.
 
 >[!TIP]
 >
@@ -129,7 +129,7 @@ Les compétences déterminent ce qu&#39;un concierge peut faire pour les visiteu
 
 Utilisez le champ Instructions du concierge pour que les réponses restent conformes aux directives de la marque. Les instructions peuvent définir les éléments suivants :
 
-- Utilisation des marques
+- Utilisation de la marque commerciale
 - Structure de réponse
 - Rubriques à éviter
 
@@ -139,6 +139,24 @@ La même zone inclut également le contenu modifiable suivant :
 
 - **Mécanismes de sécurisation :** comportements ou sujets que le concierge doit éviter.
 - **Suggestions :** des idées d’invite de suivi qui peuvent être affichées après une réponse.
+
+## Améliorer les réponses en utilisant les conversations et les évaluations
+
+Utilisez les conversations et les commentaires des visiteurs pour identifier les domaines où Brand Concierge a besoin de contenu source plus clair ou d’instructions plus spécifiques. Cela connecte la révision continue aux outils de configuration et de test du compositeur.
+
+Dans le cas d’un service de conciergerie déjà actif, validez les modifications dans un environnement de test avant de les appliquer à la production.
+
+1. [Consultez les transcriptions et les commentaires des conversations](../analytics/analytics.md#review-conversation-transcripts) pour comprendre ce que les visiteurs demandent et où les réponses doivent être améliorées. Recherchez les questions récurrentes, les informations manquantes ou les réponses qui ne suivent pas vos instructions.
+
+1. Déterminez si la lacune se situe dans l&#39;information dont dispose le concierge ou dans la façon dont il doit réagir. Mettez à jour la [source de connaissances](../knowledge-sources/knowledge-sources.md) appropriée en cas de contenu manquant ou inexact, ou affinez les instructions du concierge pour la structure de réponse, les directives de marque et les rubriques à éviter.
+
+1. Enregistrez les mises à jour de la source de connaissances et des instructions dans le compositeur. L’enregistrement de ces modifications ne nécessite pas le redéploiement du code de votre site web. Autorisez tout traitement de source de connaissances nécessaire à se terminer avant de tester les réponses qui dépendent du contenu mis à jour. Ces conseils s’appliquent aux modifications de la source de connaissances et des instructions, et non aux modifications du client web ou du code d’intégration.
+
+1. Testez les modifications enregistrées dans l’aperçu en direct et utilisez [les jeux d’évaluation](../evaluation/evaluation.md) pour comparer les réponses avec les réponses attendues. Incluez les questions représentatives des conversations que vous avez examinées, puis passez en revue les résultats signalés et affinez, enregistrez et testez à nouveau la configuration si nécessaire.
+
+>[!TIP]
+>
+>Si votre équipe dispose de requêtes de recherche de site, passez en revue les requêtes dépersonnalisées manuellement pour identifier les informations dont les visiteurs ont besoin et les lacunes de votre contenu. Les requêtes de représentant Select servent de questions d’évaluation et fournissent les réponses attendues en fonction de vos sources de connaissances.
 
 ## Configurer le ton et la voix
 
@@ -160,11 +178,11 @@ Les paramètres de style visuel contrôlent l&#39;apparence du concierge, y comp
 - Texte de clause de non-responsabilité
 - Couleurs de carte
 
-Modifiez les paramètres dans l’interface utilisateur et utilisez l’aperçu en direct pour passer en revue les modifications. Sélectionnez **Enregistrer** pour rendre les modifications permanentes.
+Modifiez les paramètres dans l’interface utilisateur et utilisez l’aperçu en direct pour passer en revue les modifications. Select **Enregistrez** pour rendre les modifications permanentes.
 
 ## Configuration des composants de conversation
 
-Les composants de conversation contrôlent les éléments individuels que les visiteurs voient dans la fenêtre de conversation. Sélectionnez un composant dans l’interface utilisateur pour ouvrir ses paramètres dans un panneau latéral.
+Les composants de conversation contrôlent les éléments individuels que les visiteurs voient dans la fenêtre de conversation. Select un composant dans l’interface utilisateur pour ouvrir ses paramètres dans un panneau latéral.
 
 | Composant | Ce qu’il contrôle |
 |---|---|
@@ -178,30 +196,30 @@ Les composants de conversation contrôlent les éléments individuels que les vi
 
 ## Configuration de la réservation de réunions et du chat en direct
 
-Réservation de réunion et discussion en direct permettent aux visiteurs de réserver des réunions avec des représentants commerciaux ou de commencer une discussion en direct avec un représentant. Ces fonctionnalités sont optimisées par un produit d’accompagnement appelé [!DNL Adobe Marketo Qualifier] et sont proposées aux visiteurs via la compétence **[!UICONTROL Remise aux ventes]**.
+Réservation de réunion et discussion en direct permettent aux visiteurs de réserver des réunions avec des représentants commerciaux ou de commencer une discussion en direct avec un représentant. Ces fonctionnalités sont optimisées par un produit compagnon appelé [!DNL Adobe Marketo Qualifier] et sont proposées aux visiteurs via la compétence **[!UICONTROL Remise aux ventes]**.
 
 ### Rôles et responsabilités
 
-- **Spécialiste marketing :** configure les compétences et les intégrations dans Brand Concierge.
+- **Marketeur :** configure les compétences et les intégrations dans Brand Concierge.
 - **Représentant commercial :** connecte son propre calendrier et configure la disponibilité dans [!DNL Adobe Marketo Qualifier].
 
 ### Configurer la réservation de réunion ou le chat en direct
 
-Pour la procédure complète, voir [Chat en direct et réservation de réunion](../sales-handoff/overview.md). La configuration se compose de quatre parties :
+Pour la procédure complète, consultez [Réservation de réunion et de conversation en direct](../sales-handoff/overview.md). La configuration se compose de quatre parties :
 
-1. [Configurer des représentants dans Adobe Marketo Qualifier](../sales-handoff/representative-setup.md) — connectez un calendrier, définissez l&#39;e-mail de confirmation et définissez le calendrier et la disponibilité du chat en direct.
+1. [Configurer des représentants dans Adobe Marketo Qualifier](../sales-handoff/representative-setup.md) — connecter un calendrier, définir l&#39;e-mail de confirmation et définir le calendrier et la disponibilité du chat en direct.
 
-1. [Acheminer les conversations vers les représentants](../sales-handoff/routing-rules.md) — choisissez un appel à tour de rôle, un agent direct ou des règles de routage personnalisées.
+1. [Acheminer les conversations vers les représentants](../sales-handoff/routing-rules.md) — choisir un agent à tour de rôle, un agent direct ou des règles de routage personnalisées.
 
-1. [Activer le chat en direct et la réservation de réunion](../sales-handoff/configure-in-composer.md) — connectez les intégrations **[!UICONTROL Réservation de réunion]** et **[!UICONTROL Chat en direct]**, puis activez la compétence **[!UICONTROL Remise aux ventes]**.
+1. [Activer le chat en direct et la réservation de réunion](../sales-handoff/configure-in-composer.md) — connecter les intégrations **[!UICONTROL Réservation de réunion]** et **[!UICONTROL Chat en direct]**, puis activer la compétence **[!UICONTROL Remise aux ventes]**.
 
-1. Sélectionnez **Simuler** pour tester l’expérience de bout en bout. Saisissez un exemple de question et confirmez qu’elle mène au flux correct de compétences et d’engagement.
+1. Select **Simuler** pour tester l’expérience de bout en bout. Saisissez un exemple de question et confirmez qu’elle mène au flux correct de compétences et d’engagement.
 
 ### Comportement après le déploiement
 
 Lorsque les fonctionnalités sont actives :
 
-- Les discussions en direct entrantes s’affichent en temps réel pour les représentants disponibles dans la [boîte de réception de conversation](../sales-handoff/chat-inbox.md).
+- Les discussions en direct entrantes apparaissent aux représentants disponibles en temps réel dans la [boîte de réception de conversation](../sales-handoff/chat-inbox.md).
 - Les réunions réservées apparaissent dans une vue de réunions et un rapport de performances de réunion est disponible dans Analytics. Voir [Surveiller les réunions et les discussions en direct](../sales-handoff/monitor.md).
 - Les réunions et conversations sont envoyées à Marketo sous forme d’activités, avec les données d’activité existantes. Voir [Données Brand Concierge dans Marketo Engage](../sales-handoff/marketo-activities.md).
 
